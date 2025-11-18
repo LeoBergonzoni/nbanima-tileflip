@@ -1,0 +1,7 @@
+config:
+  slug: nbanima-tileflip
+  name: nbanima-tileflip
+  ui:
+    surfaces:
+      - extension-team-configuration
+      - extension-top-level-site-configuration
